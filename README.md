@@ -1,15 +1,14 @@
-# Ramen 🍜
+# Ramen
 
-An Android hackathon prototype exploring a shared restaurant experience, from scanning a code to browsing a menu and managing participants and billing.
+A native Android hackathon prototype exploring a shared restaurant workflow, from camera-based entry to menu discovery and participant and billing interfaces.
 
 ![Java](https://img.shields.io/badge/Java-Android-3DDC84) ![Status](https://img.shields.io/badge/Status-Hackathon%20prototype-64748b)
 
-## Features
+## Engineering approach
 
-- Camera-based code scanning using Code Scanner / ZXing.
-- Searchable menu with category navigation.
-- Dedicated participants and billing screens.
-- Native Android navigation and list components.
+- **Scanner integration:** Code Scanner / ZXing decode callbacks, camera preview lifecycle management and navigation into the main activity.
+- **Menu interaction:** text-driven filtering, category selection and adapter-backed list rendering.
+- **UI structure:** AndroidX fragments, view binding and dedicated menu, participant and billing interfaces. The prototype does not establish production order or payment processing.
 
 ## Tech stack
 
